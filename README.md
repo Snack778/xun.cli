@@ -4,7 +4,7 @@
 
 ## 当前状态
 
-首版已完成，等待所有者确认视觉后启用 GitHub Pages。源码已包含个人介绍占位、星链真实项目、中英文感悟与三张联系方式原图。
+已启用 GitHub Pages：[访问 XUN 个人网站](https://snack778.github.io/xun.cli/)。网站包含参考图中的首页与个人介绍、星链真实项目、中英文感悟与三张联系方式原图。访问不依赖开发者电脑开机。
 
 ## 本地运行
 
@@ -42,7 +42,7 @@ Demo 在新标签页独立打开，不在个人网站内嵌入。
 
 ## 发布
 
-视觉确认后在仓库 Settings → Pages 设置：Deploy from a branch → main → /(root)。预计地址 https://snack778.github.io/xun.cli/ 。所有资源均为相对路径，无数据库、独立后端、外部字体或在线模型依赖。
+仓库 Settings → Pages 设置为：Deploy from a branch → main → /(root)。公开地址 https://snack778.github.io/xun.cli/ 。所有资源均为相对路径，无数据库、独立后端、外部字体或在线模型依赖。
 
 ## 素材说明
 
