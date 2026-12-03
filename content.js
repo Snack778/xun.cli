@@ -1,0 +1,12 @@
+window.XUN_CONTENT = {
+  about: '这里是 XUN 的个人空间，用来记录项目、探索与思考。更多关于我的真实经历，会在这里慢慢补充。',
+  interests: ['探索', '实践', '创造', '思考'],
+  projects: [{name:'星链 · 城市服务协同工作台',english:'XINGLIAN / COLLABORATIVE WORKSPACE',category:'交互演示 · 纯前端项目',description:'从一通来电，到多角色协同。以模拟的 12345 工作场景，呈现工单受理、人工派单、特急知晓、物资调拨与全局态势。',cover:'assets/xinglian.jpg',demo:'https://snack778.github.io/zhengqidemo/',source:'https://github.com/Snack778/zhengqidemo'}],
+  thoughts: [
+    {zh:'但切记，人各有异，让自己觉得有兴趣、能带来正向感受的事，不一定非得是他人认为有趣或推崇的。',en:'Remember, we are all different. What sparks your curiosity and brings you joy need not be what others find interesting or admire.'},
+    {zh:'真正自己体验过后的正向感受才作数。为了迎合他人口中所谓的趣事，那便成了伪装。',en:'What matters is the joy you discover through your own experience. Pretending to enjoy something simply because others celebrate it is a disguise.'},
+    {zh:'所以，不断体验，能更快找到某件让自己感兴趣的事。相信这份趣味，会在低谷时带来源源不断的治愈。',en:'Keep exploring, and you may find what truly moves you. Let that joy become a quiet source of comfort when life feels difficult.'},
+    {zh:'若此前便拥有某份趣事，也祝愿这份能带来正向感受的趣味，能陪你很远，很远。',en:'And if you have already found something you love, may the joy it brings stay with you for a long, long time.'}
+  ],
+  contacts: [{name:'微信',english:'WECHAT',image:'assets/wechat.jpg',filename:'XUN-微信.jpg'},{name:'视频号',english:'WECHAT CHANNELS',image:'assets/channels.jpg',filename:'XUN-视频号.jpg'},{name:'抖音',english:'DOUYIN',image:'assets/douyin.jpg',filename:'XUN-抖音.jpg'}]
+};
