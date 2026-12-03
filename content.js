@@ -1,6 +1,8 @@
 window.XUN_CONTENT = {
-  about: '这里是 XUN 的个人空间，用来记录项目、探索与思考。更多关于我的真实经历，会在这里慢慢补充。',
-  interests: ['探索', '实践', '创造', '思考'],
+  about: `这是一个热爱探索、持续学习、不断尝试的普通人。
+我相信，技术可以让生活更高效，创意可以让世界更有趣，
+而每一次的探索，都是成长的契机。`,
+  interests: ['AI与数字化', '产品与设计', '旅行与生活', '思考与分享'],
   projects: [{name:'星链 · 城市服务协同工作台',english:'XINGLIAN / COLLABORATIVE WORKSPACE',category:'交互演示 · 纯前端项目',description:'从一通来电，到多角色协同。以模拟的 12345 工作场景，呈现工单受理、人工派单、特急知晓、物资调拨与全局态势。',cover:'assets/xinglian.jpg',demo:'https://snack778.github.io/zhengqidemo/',source:'https://github.com/Snack778/zhengqidemo'}],
   thoughts: [
     {zh:'但切记，人各有异，让自己觉得有兴趣、能带来正向感受的事，不一定非得是他人认为有趣或推崇的。',en:'Remember, we are all different. What sparks your curiosity and brings you joy need not be what others find interesting or admire.'},
